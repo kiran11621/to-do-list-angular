@@ -1,0 +1,31 @@
+ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 20px 0;
+    font-family: 'Arial', sans-serif;
+    color: brown;
+    display: flex;
+}
+
+li {
+    width: 100%;
+    background-color: #f9f9f9;
+    margin-bottom: 10px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+button {
+    margin-left: 10px;
+    padding: 5px 10px;
+    font-size: 14px;
+    cursor: pointer;
+    background-color: brown;
+    color: white;
+    border: none;
+    border-radius: 4px;
+}

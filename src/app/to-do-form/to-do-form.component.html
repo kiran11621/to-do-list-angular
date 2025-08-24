@@ -1,0 +1,11 @@
+<form class="form" action="" #itemForm="ngForm">
+  <input
+    type="text"
+    name="item"
+    [(ngModel)]="inputValue"
+    required
+    placeholder="Add a new task"
+  />
+  <button *ngIf="!isEditMode" (click)="onAdd()">Add</button>
+  <button *ngIf="isEditMode" (click)="onUpdate()">Update</button>
+</form>
